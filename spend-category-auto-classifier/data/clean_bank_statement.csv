@@ -1,0 +1,153 @@
+Date,Description,Amount,Transaction Type,Balance,Category
+2025-01-02,KFC Restaurant,1200,Debit,248800.0,Food & Dining
+2025-01-04,McDonalds,887,Debit,247913.0,Food & Dining
+2025-01-06,Local Cafe,724,Debit,247189.0,Food & Dining
+2025-01-08,KFC Restaurant,1311,Debit,245878.0,Food & Dining
+2025-01-10,McDonalds,998,Debit,244880.0,Food & Dining
+2025-01-12,Local Cafe,835,Debit,244045.0,Food & Dining
+2025-01-14,KFC Restaurant,1422,Debit,242623.0,Food & Dining
+2025-01-16,McDonalds,1109,Debit,241514.0,Food & Dining
+2025-01-18,Carrefour Grocery,5400,Debit,236114.0,Grocery
+2025-01-20,Fresh Mart,2837,Debit,233277.0,Grocery
+2025-01-22,Metro Cash Carry,4374,Debit,228903.0,Grocery
+2025-01-24,Carrefour Grocery,5511,Debit,223392.0,Grocery
+2025-01-26,Fresh Mart,2948,Debit,220444.0,Grocery
+2025-01-28,Metro Cash Carry,4485,Debit,215959.0,Grocery
+2025-01-30,Carrefour Grocery,5622,Debit,210337.0,Grocery
+2025-02-01,Fresh Mart,3059,Debit,207278.0,Grocery
+2025-02-03,Shell Petrol Station,6000,Debit,201278.0,Fuel
+2025-02-05,PSO Fuel,4837,Debit,196441.0,Fuel
+2025-02-07,Total Parco,5274,Debit,191167.0,Fuel
+2025-02-09,Shell Petrol Station,6111,Debit,185056.0,Fuel
+2025-02-11,PSO Fuel,4948,Debit,180108.0,Fuel
+2025-02-13,Total Parco,5385,Debit,174723.0,Fuel
+2025-02-15,Shell Petrol Station,6222,Debit,168501.0,Fuel
+2025-02-17,PSO Fuel,5059,Debit,163442.0,Fuel
+2025-02-19,Uber Trip,550,Debit,162892.0,Transport
+2025-02-21,Careem Ride,737,Debit,162155.0,Transport
+2025-02-23,Metro Ticket,154,Debit,162001.0,Transport
+2025-02-25,Uber Trip,661,Debit,161340.0,Transport
+2025-02-27,Careem Ride,848,Debit,160492.0,Transport
+2025-03-01,Metro Ticket,265,Debit,160227.0,Transport
+2025-03-03,Uber Trip,772,Debit,159455.0,Transport
+2025-03-05,Careem Ride,959,Debit,158496.0,Transport
+2025-03-07,Nike Store,8500,Debit,149996.0,Shopping
+2025-03-09,Zara Outlet,7237,Debit,142759.0,Shopping
+2025-03-11,Sapphire Store,3674,Debit,139085.0,Shopping
+2025-03-13,Nike Store,8611,Debit,130474.0,Shopping
+2025-03-15,Zara Outlet,7348,Debit,123126.0,Shopping
+2025-03-17,Sapphire Store,3785,Debit,119341.0,Shopping
+2025-03-19,Nike Store,8722,Debit,110619.0,Shopping
+2025-03-21,Zara Outlet,7459,Debit,103160.0,Shopping
+2025-03-23,City Pharmacy,2300,Debit,100860.0,Medical
+2025-03-25,Aga Khan Lab,4237,Debit,96623.0,Medical
+2025-03-27,Health Clinic,3574,Debit,93049.0,Medical
+2025-03-29,City Pharmacy,2411,Debit,90638.0,Medical
+2025-03-31,Aga Khan Lab,4348,Debit,86290.0,Medical
+2025-04-02,Health Clinic,3685,Debit,82605.0,Medical
+2025-04-04,City Pharmacy,2522,Debit,80083.0,Medical
+2025-04-06,Aga Khan Lab,4459,Debit,75624.0,Medical
+2025-04-08,K Electric Utility,7800,Debit,67824.0,Utilities
+2025-04-10,Sui Gas Bill,2137,Debit,65687.0,Utilities
+2025-04-12,Water Board,974,Debit,64713.0,Utilities
+2025-04-14,K Electric Utility,7911,Debit,56802.0,Utilities
+2025-04-16,Sui Gas Bill,2248,Debit,54554.0,Utilities
+2025-04-18,Water Board,1085,Debit,53469.0,Utilities
+2025-04-20,K Electric Utility,8022,Debit,45447.0,Utilities
+2025-04-22,Sui Gas Bill,2359,Debit,43088.0,Utilities
+2025-04-24,Coursera Course,2500,Debit,40588.0,Education
+2025-04-26,University Fee,18037,Debit,22551.0,Education
+2025-04-28,Book Shop,1674,Debit,20877.0,Education
+2025-04-30,Coursera Course,2611,Debit,18266.0,Education
+2025-05-02,University Fee,18148,Debit,118.0,Education
+2025-05-04,Book Shop,1785,Debit,-1667.0,Education
+2025-05-06,Coursera Course,2722,Debit,-4389.0,Education
+2025-05-08,University Fee,18259,Debit,-22648.0,Education
+2025-05-10,Netflix Subscription,700,Debit,-23348.0,Entertainment
+2025-05-12,Cinema Ticket,1137,Debit,-24485.0,Entertainment
+2025-05-14,Spotify Premium,424,Debit,-24909.0,Entertainment
+2025-05-16,Netflix Subscription,811,Debit,-25720.0,Entertainment
+2025-05-18,Cinema Ticket,1248,Debit,-26968.0,Entertainment
+2025-05-20,Spotify Premium,535,Debit,-27503.0,Entertainment
+2025-05-22,Netflix Subscription,922,Debit,-28425.0,Entertainment
+2025-05-24,Cinema Ticket,1359,Debit,-29784.0,Entertainment
+2025-05-26,Employer Salary Credit,120000,Credit,90216.0,Salary
+2025-05-28,Monthly Payroll,110037,Credit,200253.0,Salary
+2025-05-30,Salary Deposit,125074,Credit,325327.0,Salary
+2025-06-01,Employer Salary Credit,120111,Credit,445438.0,Salary
+2025-06-03,Monthly Payroll,110148,Credit,555586.0,Salary
+2025-06-05,Salary Deposit,125185,Credit,680771.0,Salary
+2025-06-07,Employer Salary Credit,120222,Credit,800993.0,Salary
+2025-06-09,Monthly Payroll,110259,Credit,911252.0,Salary
+2025-06-11,Mutual Fund Investment,15000,Debit,896252.0,Investment
+2025-06-13,Stock Broker,20037,Debit,876215.0,Investment
+2025-06-15,ETF Purchase,10074,Debit,866141.0,Investment
+2025-06-17,Mutual Fund Investment,15111,Debit,851030.0,Investment
+2025-06-19,Stock Broker,20148,Debit,830882.0,Investment
+2025-06-21,ETF Purchase,10185,Debit,820697.0,Investment
+2025-06-23,Mutual Fund Investment,15222,Debit,805475.0,Investment
+2025-06-25,Stock Broker,20259,Debit,785216.0,Investment
+2025-06-27,Bank Transfer to Ali,5000,Debit,780216.0,Transfer
+2025-06-29,IBFT Transfer,8537,Debit,771679.0,Transfer
+2025-07-01,Wallet Transfer,2274,Debit,769405.0,Transfer
+2025-07-03,Bank Transfer to Ali,5111,Debit,764294.0,Transfer
+2025-07-05,IBFT Transfer,8648,Debit,755646.0,Transfer
+2025-07-07,Wallet Transfer,2385,Debit,753261.0,Transfer
+2025-07-09,Bank Transfer to Ali,5222,Debit,748039.0,Transfer
+2025-07-11,IBFT Transfer,8759,Debit,739280.0,Transfer
+2025-07-13,ATM Cash Withdrawal,10000,Debit,729280.0,ATM Withdrawal
+2025-07-15,ATM Withdrawal,5037,Debit,724243.0,ATM Withdrawal
+2025-07-17,Cash Machine,8074,Debit,716169.0,ATM Withdrawal
+2025-07-19,ATM Cash Withdrawal,10111,Debit,706058.0,ATM Withdrawal
+2025-07-21,ATM Withdrawal,5148,Debit,700910.0,ATM Withdrawal
+2025-07-23,Cash Machine,8185,Debit,692725.0,ATM Withdrawal
+2025-07-25,ATM Cash Withdrawal,10222,Debit,682503.0,ATM Withdrawal
+2025-07-27,ATM Withdrawal,5259,Debit,677244.0,ATM Withdrawal
+2025-07-29,Daraz Online Order,3200,Debit,674044.0,Online Shopping
+2025-07-31,Amazon Marketplace,6537,Debit,667507.0,Online Shopping
+2025-08-02,Foodpanda Order,1274,Debit,666233.0,Online Shopping
+2025-08-04,Daraz Online Order,3311,Debit,662922.0,Online Shopping
+2025-08-06,Amazon Marketplace,6648,Debit,656274.0,Online Shopping
+2025-08-08,Foodpanda Order,1385,Debit,654889.0,Online Shopping
+2025-08-10,Daraz Online Order,3422,Debit,651467.0,Online Shopping
+2025-08-12,Amazon Marketplace,6759,Debit,644708.0,Online Shopping
+2025-08-14,PTCL Internet Bill,2800,Debit,641908.0,Bills
+2025-08-16,Mobile Postpaid Bill,1837,Debit,640071.0,Bills
+2025-08-18,Cable TV Bill,1574,Debit,638497.0,Bills
+2025-08-20,PTCL Internet Bill,2911,Debit,635586.0,Bills
+2025-08-22,Mobile Postpaid Bill,1948,Debit,633638.0,Bills
+2025-08-24,Cable TV Bill,1685,Debit,631953.0,Bills
+2025-08-26,PTCL Internet Bill,3022,Debit,628931.0,Bills
+2025-08-28,Mobile Postpaid Bill,2059,Debit,626872.0,Bills
+2025-08-30,Apartment Rent,45000,Debit,581872.0,Rent
+2025-09-01,House Rent Payment,50037,Debit,531835.0,Rent
+2025-09-03,Office Rent,30074,Debit,501761.0,Rent
+2025-09-05,Apartment Rent,45111,Debit,456650.0,Rent
+2025-09-07,House Rent Payment,50148,Debit,406502.0,Rent
+2025-09-09,Office Rent,30185,Debit,376317.0,Rent
+2025-09-11,Apartment Rent,45222,Debit,331095.0,Rent
+2025-09-13,House Rent Payment,50259,Debit,280836.0,Rent
+2025-09-15,Jubilee Insurance,6500,Debit,274336.0,Insurance
+2025-09-17,EFU Premium,4237,Debit,270099.0,Insurance
+2025-09-19,Life Insurance,5074,Debit,265025.0,Insurance
+2025-09-21,Jubilee Insurance,6611,Debit,258414.0,Insurance
+2025-09-23,EFU Premium,4348,Debit,254066.0,Insurance
+2025-09-25,Life Insurance,5185,Debit,248881.0,Insurance
+2025-09-27,Jubilee Insurance,6722,Debit,242159.0,Insurance
+2025-09-29,EFU Premium,4459,Debit,237700.0,Insurance
+2025-10-01,PIA Flight Booking,35000,Debit,202700.0,Travel
+2025-10-03,Hotel Reservation,18037,Debit,184663.0,Travel
+2025-10-05,Train Ticket,3074,Debit,181589.0,Travel
+2025-10-07,PIA Flight Booking,35111,Debit,146478.0,Travel
+2025-10-09,Hotel Reservation,18148,Debit,128330.0,Travel
+2025-10-11,Train Ticket,3185,Debit,125145.0,Travel
+2025-10-13,PIA Flight Booking,35222,Debit,89923.0,Travel
+2025-10-15,Hotel Reservation,18259,Debit,71664.0,Travel
+2025-10-17,Miscellaneous Purchase,1200,Debit,70464.0,Others
+2025-10-19,Service Charge,337,Debit,70127.0,Others
+2025-10-21,Unknown Merchant,1024,Debit,69103.0,Others
+2025-10-23,Miscellaneous Purchase,1311,Debit,67792.0,Others
+2025-10-25,Service Charge,448,Debit,67344.0,Others
+2025-10-27,Unknown Merchant,1135,Debit,66209.0,Others
+2025-10-29,Miscellaneous Purchase,1422,Debit,64787.0,Others
+2025-10-31,Service Charge,559,Debit,64228.0,Others
